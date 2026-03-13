@@ -1,0 +1,148 @@
+body {
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 900px;
+  width:90%;
+  margin: auto;
+  padding: 20px;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 25px;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-weight:700;
+}
+
+
+/* Stats */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.stat-box {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+@media (max-width: 480px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Filters */
+
+.filter-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.select-box,
+.search-input {
+  padding: 8px;
+  font-size: 14px;
+}
+
+.search-input {
+  flex: 1;
+}
+
+@media (max-width: 480px) {
+  .filter-box {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .filter-box input,
+  .filter-box select,
+  .filter-box button {
+    width: 100%;
+  }
+}
+/* Cards */
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+@media (max-width: 480px) {
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.card:hover {
+  box-shadow: 0 0 5px gray;
+}
+
+/* Button */
+
+.request-btn {
+  margin-top: 10px;
+  padding: 7px 12px;
+  background: rgb(97, 55, 136);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.request-btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.sort-btn {
+  padding: 8px 12px;
+  background: white;
+  border: 1px solid rgb(0, 0, 0);
+  color: rgb(26, 50, 134);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.sort-btn:hover {
+  background: rgb(82, 60, 111);
+  color: white;
+}
+
+/* Loading Spinner */
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid lightgray;
+  border-top: 5px solid rgb(139, 92, 187);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 40px auto;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
